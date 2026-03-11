@@ -3890,7 +3890,7 @@ class ReportDialog(QDialog):
             response = requests.post(
                 url="https://openrouter.ai/api/v1/chat/completions",
                 headers={
-                    "Authorization": "Bearer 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",
+                    "Authorization": "CLE_API_OPENROUTER",
                     "Content-Type": "application/json",
                     "HTTP-Referer": "http://localhost:8000",
                     "X-Title": "BookFlow_Manager",
